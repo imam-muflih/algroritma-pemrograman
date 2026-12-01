@@ -27,6 +27,7 @@ while True:
         harga=75000
     else:
         print("pilihan tidak ada")
+        continue
     jumlah=int(input("masukkan jumlah tiket:"))
     if jumlah<1:
         print("jumlah tiket tidak boleh kurang dari 1")

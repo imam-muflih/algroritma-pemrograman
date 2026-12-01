@@ -1,6 +1,7 @@
 jumlah_total=0
 total=0
-
+diskon=0
+total_bayar=0
 while True:
     print("===sistem pemesanan tiket===")
     print("1.Reguler-Rp 25.000")
